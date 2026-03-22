@@ -1,0 +1,22 @@
+{
+  "run_id": "bcbf33e2-208a-4098-b32f-1f5cfdb22edc",
+  "teacher_model": "gemini-2.5-flash",
+  "created_at": "2026-01-16T03:38:11.667283+00:00",
+  "out_dir": "./synthetic_rp_data",
+  "anchor_path": "/home/shiin/root/projects/Eve/src/animu25-ai-chatbot-project/src/data_gen/prompts/anchor.txt",
+  "lore_path": "/home/shiin/root/projects/Eve/src/animu25-ai-chatbot-project/src/data_gen/prompts/lore.txt",
+  "sft_category_file": "/home/shiin/root/projects/Eve/src/animu25-ai-chatbot-project/src/data_gen/prompts/sft_categories.txt",
+  "edge_category_file": "/home/shiin/root/projects/Eve/src/animu25-ai-chatbot-project/src/data_gen/prompts/edge_categories.txt",
+  "notes": "Pipe-format categories loaded from prompts/. Categories expanded to rules/patterns; then SFT seeds + edge scenarios generated.",
+  "mix": {
+    "num_sft_seeds_per_sft_category": 2,
+    "num_edge_scenarios_per_edge_category": 2,
+    "sft_dialogues_per_seed": 1,
+    "edge_sft_dialogues_per_edge": 1,
+    "lore_prob": 0.35
+  },
+  "num_sft_categories": 52,
+  "num_edge_categories": 23,
+  "num_sft_seeds": 104,
+  "num_edge_cases": 46
+}
